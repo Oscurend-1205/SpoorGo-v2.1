@@ -135,7 +135,7 @@ composer dev
 
 | Nama | Role |
 | ---- | ---- |
-| **M Auril Aditya Narendra** | Fullstack Developer & Project Manager (Ketua) |
+| **M Auril Aditya Narendra** | Fullstack Developer & Project Manager |
 | **Asmaratungga Avenda D P** | Front-End Developer |
 | **M Adzhahabi Putra D** | System Analyst |
 | **Moh Farhan Ali** | Database Engineer |
