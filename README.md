@@ -133,7 +133,16 @@ composer dev
 
 ## 👥 Tim Pengembang
 
-Dikembangkan sebagai proyek web aplikasi pemesanan tiket kereta api modern.
+| Nama | Role |
+| ---- | ---- |
+| **M Auril Aditya Narendra** | Fullstack Developer & Project Manager (Ketua) |
+| **Asmaratungga Avenda D P** | Front-End Developer |
+| **M Adzhahabi Putra D** | System Analyst |
+| **Moh Farhan Ali** | Database Engineer |
+| **Yudhistira Empi** | QA Tester |
+| **Audina Ike Wati** | Business Analyst (BA) |
+| **Devia Amanda P** | UI/UX Designer |
+| **Syani Carissa S** | Administrator |
 
 ---
 
