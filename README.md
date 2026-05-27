@@ -142,7 +142,7 @@ composer dev
 | **Yudhistira Empi** | QA Tester |
 | **Audina Ike Wati** | Business Analyst (BA) |
 | **Devia Amanda P** | UI/UX Designer |
-| **Syani Carissa S** | Administrator |
+| **Syani Carissa Syawaluna** | Administrator |
 
 ---
 
